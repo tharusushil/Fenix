@@ -1,0 +1,8 @@
+{
+  "name": "fenix-website",
+  "version": "1.0.0",
+  "description": "Fenix fashion website with AI chat",
+  "dependencies": {
+    "openai": "^4.20.0"
+  }
+}
