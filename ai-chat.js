@@ -3,7 +3,7 @@ document.addEventListener('DOMContentLoaded', function() {
     // Create chat widget HTML
     const chatWidget = document.createElement('div');
     chatWidget.innerHTML = `
-        <div id="ai-chat-widget" style="position: fixed; top: 45%; right:0px; transform: translateY(-50%); z-index: 9999;">
+        <div id="ai-chat-widget" style="position: fixed; top: 35%; right:0px; transform: translateY(-50%); z-index: 9999;">
             <!-- Chat Button -->
             <button id="chat-toggle" style="width: 56px; height: 56px; background: linear-gradient(to right, #9333ea, #2563eb); border-radius: 50%; box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1); display: flex; align-items: center; justify-content: center; color: white; border: none; cursor: pointer; transition: transform 0.2s;">
                 <svg id="chat-icon" class="w-6 h-6" style="width: 24px; height: 24px;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -20,7 +20,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     <h3 style="font-weight: bold; margin: 0;">Fenix AI Assistant</h3>
                     <p style="font-size: 14px; opacity: 0.9; margin: 4px 0 0 0;">How can I help you today?</p>
                 </div>
-                <div id="chat-messages" style="height: 320px; overflow-y: auto; padding: 16px;">
+                <div id="chat-messages" style="height: 200px; overflow-y: auto; padding: 16px;">
                     <div style="display: flex; align-items: flex-start; gap: 8px; margin-bottom: 12px;">
                         <div style="width: 32px; height: 32px; background: linear-gradient(to right, #9333ea, #2563eb); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 12px; font-weight: bold;">AI</div>
                         <div style="background: #f3f4f6; border-radius: 8px; padding: 12px; max-width: 256px;">
