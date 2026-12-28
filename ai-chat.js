@@ -116,12 +116,16 @@ document.addEventListener('DOMContentLoaded', function() {
             if (data.response) {
                 addMessage(data.response, 'ai');
             } else {
-                addMessage('Sorry, I encountered an error. Please try again.', 'ai');
+                // Fallback to simple responses
+                const fallbackResponse = getSimpleResponse(message);
+                addMessage(fallbackResponse, 'ai');
             }
         } catch (error) {
             console.error('AI API error:', error);
             document.getElementById('typing-indicator').remove();
-            addMessage('Sorry, I encountered an error. Please try again.', 'ai');
+            // Fallback to simple responses
+            const fallbackResponse = getSimpleResponse(message);
+            addMessage(fallbackResponse, 'ai');
         }
     }
 
@@ -178,5 +182,31 @@ document.addEventListener('DOMContentLoaded', function() {
         
         chatMessages.appendChild(messageDiv);
         chatMessages.scrollTop = chatMessages.scrollHeight;
+    }
+
+    // Simple fallback responses when API is not available
+    function getSimpleResponse(message) {
+        const lowerMessage = message.toLowerCase();
+        
+        if (lowerMessage.includes('price') || lowerMessage.includes('cost')) {
+            return "Our prices range from $50 to $500 depending on the collection. Would you like me to show you specific items?";
+        }
+        if (lowerMessage.includes('size') || lowerMessage.includes('fit')) {
+            return "We offer sizes XS to XXL. I recommend checking our size guide for accurate measurements. What size are you looking for?";
+        }
+        if (lowerMessage.includes('delivery') || lowerMessage.includes('shipping')) {
+            return "We offer free shipping on orders over $100. Standard delivery takes 3-5 business days.";
+        }
+        if (lowerMessage.includes('return') || lowerMessage.includes('refund')) {
+            return "We accept returns within 30 days of purchase. Items must be unworn with original tags.";
+        }
+        if (lowerMessage.includes('style') || lowerMessage.includes('outfit')) {
+            return "I'd love to help with styling! What occasion are you dressing for? I can suggest looks from our collections.";
+        }
+        if (lowerMessage.includes('hello') || lowerMessage.includes('hi')) {
+            return "Hello! Welcome to Fenix. How can I assist you today?";
+        }
+        
+        return "I'm here to help! You can ask me about our products, sizes, shipping, returns, or styling advice.";
     }
 });
