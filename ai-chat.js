@@ -3,7 +3,7 @@ document.addEventListener('DOMContentLoaded', function() {
     // Create chat widget HTML
     const chatWidget = document.createElement('div');
     chatWidget.innerHTML = `
-        <div id="ai-chat-widget" style="position: fixed; top: 75%; right:80px; transform: translateY(-50%); z-index: 9999;">
+        <div id="ai-chat-widget" style="position: fixed; top: 45%; right:0px; transform: translateY(-50%); z-index: 9999;">
             <!-- Chat Button -->
             <button id="chat-toggle" style="width: 56px; height: 56px; background: linear-gradient(to right, #9333ea, #2563eb); border-radius: 50%; box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1); display: flex; align-items: center; justify-content: center; color: white; border: none; cursor: pointer; transition: transform 0.2s;">
                 <svg id="chat-icon" class="w-6 h-6" style="width: 24px; height: 24px;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
