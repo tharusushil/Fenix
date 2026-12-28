@@ -188,25 +188,82 @@ document.addEventListener('DOMContentLoaded', function() {
     function getSimpleResponse(message) {
         const lowerMessage = message.toLowerCase();
         
-        if (lowerMessage.includes('price') || lowerMessage.includes('cost')) {
-            return "Our prices range from $50 to $500 depending on the collection. Would you like me to show you specific items?";
-        }
-        if (lowerMessage.includes('size') || lowerMessage.includes('fit')) {
-            return "We offer sizes XS to XXL. I recommend checking our size guide for accurate measurements. What size are you looking for?";
-        }
-        if (lowerMessage.includes('delivery') || lowerMessage.includes('shipping')) {
-            return "We offer free shipping on orders over $100. Standard delivery takes 3-5 business days.";
-        }
-        if (lowerMessage.includes('return') || lowerMessage.includes('refund')) {
-            return "We accept returns within 30 days of purchase. Items must be unworn with original tags.";
-        }
-        if (lowerMessage.includes('style') || lowerMessage.includes('outfit')) {
-            return "I'd love to help with styling! What occasion are you dressing for? I can suggest looks from our collections.";
-        }
-        if (lowerMessage.includes('hello') || lowerMessage.includes('hi')) {
-            return "Hello! Welcome to Fenix. How can I assist you today?";
+        // Prices
+        if (lowerMessage.includes('price') || lowerMessage.includes('cost') || lowerMessage.includes('expensive') || lowerMessage.includes('cheap')) {
+            return "Our prices range from $50 to $500 depending on the collection. We offer premium quality at competitive prices. Would you like to know about specific items?";
         }
         
-        return "I'm here to help! You can ask me about our products, sizes, shipping, returns, or styling advice.";
+        // Sizes
+        if (lowerMessage.includes('size') || lowerMessage.includes('fit') || lowerMessage.includes('small') || lowerMessage.includes('large') || lowerMessage.includes('medium')) {
+            return "We offer sizes XS to XXL. I recommend checking our size guide for accurate measurements. What size are you looking for? I can help you find the perfect fit.";
+        }
+        
+        // Shipping
+        if (lowerMessage.includes('delivery') || lowerMessage.includes('shipping') || lowerMessage.includes('ship') || lowerMessage.includes('deliver')) {
+            return "We offer free shipping on orders over $100. Standard delivery takes 3-5 business days, while express shipping takes 1-2 business days. We ship worldwide!";
+        }
+        
+        // Returns
+        if (lowerMessage.includes('return') || lowerMessage.includes('refund') || lowerMessage.includes('exchange')) {
+            return "We accept returns within 30 days of purchase. Items must be unworn with original tags. Refunds are processed within 5-7 business days. Need help with a return?";
+        }
+        
+        // Styling
+        if (lowerMessage.includes('style') || lowerMessage.includes('outfit') || lowerMessage.includes('wear') || lowerMessage.includes('fashion') || lowerMessage.includes('look')) {
+            return "I'd love to help with styling! Whether it's casual, formal, or streetwear, I can suggest looks from our collections. What occasion are you dressing for?";
+        }
+        
+        // Products/Collections
+        if (lowerMessage.includes('product') || lowerMessage.includes('collection') || lowerMessage.includes('item') || lowerMessage.includes('what do you have')) {
+            return "We have amazing collections including streetwear, formal wear, casual comfort, and sustainable fashion. Check out our Looks page to see our latest styles!";
+        }
+        
+        // Materials/Quality
+        if (lowerMessage.includes('material') || lowerMessage.includes('fabric') || lowerMessage.includes('quality') || lowerMessage.includes('made of')) {
+            return "We use premium materials including organic cotton, sustainable fabrics, and high-quality blends. All our products are designed for comfort and durability.";
+        }
+        
+        // Stock/Availability
+        if (lowerMessage.includes('stock') || lowerMessage.includes('available') || lowerMessage.includes('in stock') || lowerMessage.includes('sold out')) {
+            return "Most items are in stock and ready to ship. Limited edition items may sell out quickly. Check the product page for real-time availability.";
+        }
+        
+        // Payment
+        if (lowerMessage.includes('payment') || lowerMessage.includes('pay') || lowerMessage.includes('card') || lowerMessage.includes('credit') || lowerMessage.includes('debit')) {
+            return "We accept all major credit cards, PayPal, Apple Pay, and Google Pay. All payments are secure and encrypted.";
+        }
+        
+        // Contact/Support
+        if (lowerMessage.includes('contact') || lowerMessage.includes('support') || lowerMessage.includes('help') || lowerMessage.includes('customer service')) {
+            return "You can reach our customer service team via the Contact page, email us at support@fenix.com, or use this chat! We're here to help.";
+        }
+        
+        // About/Company
+        if (lowerMessage.includes('about') || lowerMessage.includes('company') || lowerMessage.includes('who are you') || lowerMessage.includes('brand')) {
+            return "Fenix is a premium fashion brand dedicated to quality, style, and sustainability. We believe fashion should make you feel confident and unique.";
+        }
+        
+        // Location/Store
+        if (lowerMessage.includes('location') || lowerMessage.includes('store') || lowerMessage.includes('where') || lowerMessage.includes('address')) {
+            return "We're primarily an online brand, but you can find our products at select retail partners. Check our website for the nearest store location.";
+        }
+        
+        // Greetings
+        if (lowerMessage.includes('hello') || lowerMessage.includes('hi') || lowerMessage.includes('hey') || lowerMessage.includes('good morning') || lowerMessage.includes('good afternoon') || lowerMessage.includes('good evening')) {
+            return "Hello! Welcome to Fenix. I'm here to help with anything you need - products, sizes, shipping, returns, or styling advice. What can I assist you with today?";
+        }
+        
+        // Thanks
+        if (lowerMessage.includes('thank') || lowerMessage.includes('thanks') || lowerMessage.includes('appreciate')) {
+            return "You're welcome! If you need anything else, just ask. Enjoy shopping at Fenix!";
+        }
+        
+        // Goodbye
+        if (lowerMessage.includes('bye') || lowerMessage.includes('goodbye') || lowerMessage.includes('see you')) {
+            return "Goodbye! Thanks for chatting with us. Come back anytime if you need help. Have a great day!";
+        }
+        
+        // Default helpful response
+        return "I'm here to help! You can ask me about our products, sizes, prices, shipping, returns, payment methods, styling advice, or anything else about Fenix. What would you like to know?";
     }
 });
