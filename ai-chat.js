@@ -3,29 +3,29 @@ document.addEventListener('DOMContentLoaded', function() {
     // Create chat widget HTML
     const chatWidget = document.createElement('div');
     chatWidget.innerHTML = `
-        <div id="ai-chat-widget" class="fixed bottom-6 right-6 z-50">
+        <div id="ai-chat-widget" style="position: fixed; bottom: 24px; right: 24px; z-index: 9999;">
             <!-- Chat Button -->
-            <button id="chat-toggle" class="w-14 h-14 bg-gradient-to-r from-purple-600 to-blue-600 rounded-full shadow-lg flex items-center justify-center text-white hover:scale-110 transition-transform">
-                <svg id="chat-icon" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <button id="chat-toggle" style="width: 56px; height: 56px; background: linear-gradient(to right, #9333ea, #2563eb); border-radius: 50%; box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1); display: flex; align-items: center; justify-content: center; color: white; border: none; cursor: pointer; transition: transform 0.2s;">
+                <svg id="chat-icon" class="w-6 h-6" style="width: 24px; height: 24px;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"></path>
                 </svg>
-                <svg id="close-icon" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <svg id="close-icon" class="w-6 h-6 hidden" style="width: 24px; height: 24px; display: none;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
                 </svg>
             </button>
 
             <!-- Chat Window -->
-            <div id="chat-window" class="hidden absolute bottom-20 right-0 w-80 bg-white rounded-2xl shadow-2xl overflow-hidden">
-                <div class="bg-gradient-to-r from-purple-600 to-blue-600 p-4 text-white">
-                    <h3 class="font-bold">Fenix AI Assistant</h3>
-                    <p class="text-sm opacity-90">How can I help you today?</p>
+            <div id="chat-window" style="display: none; position: absolute; bottom: 80px; right: 0; width: 320px; background: white; border-radius: 16px; box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25); overflow: hidden;">
+                <div style="background: linear-gradient(to right, #9333ea, #2563eb); padding: 16px; color: white;">
+                    <h3 style="font-weight: bold; margin: 0;">Fenix AI Assistant</h3>
+                    <p style="font-size: 14px; opacity: 0.9; margin: 4px 0 0 0;">How can I help you today?</p>
                 </div>
-                <div id="chat-messages" class="h-80 overflow-y-auto p-4 space-y-3">
-                    <div class="flex items-start gap-2">
-                        <div class="w-8 h-8 bg-gradient-to-r from-purple-600 to-blue-600 rounded-full flex items-center justify-center text-white text-sm font-bold">AI</div>
-                        <div class="bg-gray-100 rounded-lg p-3 max-w-xs">
-                            <p class="text-sm">Hello! I'm your Fenix AI assistant. I can help you with:</p>
-                            <ul class="text-sm mt-1 list-disc list-inside">
+                <div id="chat-messages" style="height: 320px; overflow-y: auto; padding: 16px;">
+                    <div style="display: flex; align-items: flex-start; gap: 8px; margin-bottom: 12px;">
+                        <div style="width: 32px; height: 32px; background: linear-gradient(to right, #9333ea, #2563eb); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 12px; font-weight: bold;">AI</div>
+                        <div style="background: #f3f4f6; border-radius: 8px; padding: 12px; max-width: 256px;">
+                            <p style="font-size: 14px; margin: 0;">Hello! I'm your Fenix AI assistant. I can help you with:</p>
+                            <ul style="font-size: 14px; margin: 4px 0 0 16px; padding: 0;">
                                 <li>Product recommendations</li>
                                 <li>Size guides</li>
                                 <li>Order information</li>
@@ -34,11 +34,11 @@ document.addEventListener('DOMContentLoaded', function() {
                         </div>
                     </div>
                 </div>
-                <div class="p-4 border-t">
-                    <div class="flex gap-2">
-                        <input type="text" id="chat-input" placeholder="Type your message..." class="flex-1 px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500">
-                        <button id="send-btn" class="bg-gradient-to-r from-purple-600 to-blue-600 text-white px-4 py-2 rounded-lg hover:opacity-90 transition-opacity">
-                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <div style="padding: 16px; border-top: 1px solid #e5e7eb;">
+                    <div style="display: flex; gap: 8px;">
+                        <input type="text" id="chat-input" placeholder="Type your message..." style="flex: 1; padding: 8px 12px; border: 1px solid #d1d5db; border-radius: 8px; outline: none;">
+                        <button id="send-btn" style="background: linear-gradient(to right, #9333ea, #2563eb); color: white; padding: 8px 16px; border-radius: 8px; border: none; cursor: pointer;">
+                            <svg style="width: 20px; height: 20px;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"></path>
                             </svg>
                         </button>
@@ -60,9 +60,15 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // Toggle chat window
     chatToggle.addEventListener('click', () => {
-        chatWindow.classList.toggle('hidden');
-        chatIcon.classList.toggle('hidden');
-        closeIcon.classList.toggle('hidden');
+        if (chatWindow.style.display === 'none') {
+            chatWindow.style.display = 'block';
+            chatIcon.style.display = 'none';
+            closeIcon.style.display = 'block';
+        } else {
+            chatWindow.style.display = 'none';
+            chatIcon.style.display = 'block';
+            closeIcon.style.display = 'none';
+        }
     });
 
     // Send message
@@ -146,18 +152,27 @@ document.addEventListener('DOMContentLoaded', function() {
     // Add message to chat
     function addMessage(text, sender) {
         const messageDiv = document.createElement('div');
-        messageDiv.className = 'flex items-start gap-2 ' + (sender === 'user' ? 'flex-row-reverse' : '');
+        messageDiv.style.display = 'flex';
+        messageDiv.style.alignItems = 'flex-start';
+        messageDiv.style.gap = '8px';
+        messageDiv.style.marginBottom = '12px';
+        
+        if (sender === 'user') {
+            messageDiv.style.flexDirection = 'row-reverse';
+        }
         
         const avatar = sender === 'user' 
-            ? '<div class="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-gray-700 text-sm font-bold">You</div>'
-            : '<div class="w-8 h-8 bg-gradient-to-r from-purple-600 to-blue-600 rounded-full flex items-center justify-center text-white text-sm font-bold">AI</div>';
+            ? '<div style="width: 32px; height: 32px; background: #d1d5db; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #374151; font-size: 12px; font-weight: bold;">You</div>'
+            : '<div style="width: 32px; height: 32px; background: linear-gradient(to right, #9333ea, #2563eb); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 12px; font-weight: bold;">AI</div>';
         
-        const bubbleClass = sender === 'user' ? 'bg-purple-600 text-white' : 'bg-gray-100';
+        const bubbleStyle = sender === 'user' 
+            ? 'background: #9333ea; color: white;' 
+            : 'background: #f3f4f6; color: #1f2937;';
         
         messageDiv.innerHTML = `
             ${avatar}
-            <div class="${bubbleClass} rounded-lg p-3 max-w-xs">
-                <p class="text-sm">${text}</p>
+            <div style="${bubbleStyle} border-radius: 8px; padding: 12px; max-width: 256px;">
+                <p style="font-size: 14px; margin: 0;">${text}</p>
             </div>
         `;
         
