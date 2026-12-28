@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Fenix - Premium fashion clothing brand offering curated collections of streetwear, formal wear, casual comfort, and sustainable fashion. Discover quality clothing designed for those who dare to stand out.">
+    <meta name="keywords" content="fashion, clothing, streetwear, formal wear, casual fashion, sustainable clothing, premium fashion, Fenix, fashion brand, clothing store">
+    <meta name="author" content="Fenix">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#667eea">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://fenix.com/">
+    <meta property="og:title" content="Fenix | Premium Clothing Brand">
+    <meta property="og:description" content="Discover our curated collection of premium clothing designed for those who dare to stand out. Quality meets style in every stitch.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=1200&h=630&fit=crop">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://fenix.com/">
+    <meta property="twitter:title" content="Fenix | Premium Clothing Brand">
+    <meta property="twitter:description" content="Discover our curated collection of premium clothing designed for those who dare to stand out.">
+    <meta property="twitter:image" content="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=1200&h=630&fit=crop">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://fenix.com/">
+    
+    <title>Fenix | Premium Clothing Brand</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="fenix.css">
+</head>
+<body class="bg-white text-gray-900 overflow-x-hidden">
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-lg border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="hidden md:flex items-center gap-8">
+                <a href="#services" class="nav-link text-gray-700 hover:text-gray-900 transition-colors">Collections</a>
+                <a href="looks.html" class="nav-link text-gray-700 hover:text-gray-900 transition-colors">Looks</a>
+            </div>
+            <a href="#" class="text-2xl font-bold gradient-text">Fenix</a>
+            <div class="hidden md:flex items-center gap-8">
+                <a href="about.html" class="nav-link text-gray-700 hover:text-gray-900 transition-colors">About</a>
+                <a href="contact.html" class="nav-link text-gray-700 hover:text-gray-900 transition-colors">Contact</a>
+            </div>
+            <button class="md:hidden text-gray-900" id="menuBtn">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="fixed inset-0 z-40 bg-white hidden flex-col items-center justify-center gap-8" id="mobileMenu">
+        <a href="#services" class="text-2xl text-gray-700 hover:text-gray-900">Collections</a>
+        <a href="looks.html" class="text-2xl text-gray-700 hover:text-gray-900">Looks</a>
+        <a href="about.html" class="text-2xl text-gray-700 hover:text-gray-900">About</a>
+        <a href="contact.html" class="text-2xl text-gray-700 hover:text-gray-900">Contact</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient min-h-screen flex items-center justify-center relative overflow-hidden bg-gray-900" style="background-image: url(./fen.jpg); background-size: cover; background-position: center;">
+        <div class="absolute inset-0 bg-black/50 z-10"></div>
+        <div class="max-w-7xl mx-auto px-6 text-center relative z-10">
+            <!-- Fenix Logo -->
+            <div class="mb-8">
+                <div class="inline-flex items-center justify-center w-24 h-24 md:w-32 md:h-32 rounded-full bg-gradient-to-r from-purple-600 to-blue-600 shadow-2xl">
+                    <span class="text-4xl md:text-5xl font-bold text-white">F</span>
+                </div>
+            </div>
+            <h1 class="hero-title text-5xl md:text-7xl lg:text-8xl font-bold mb-6 leading-tight">
+                Premium Fashion<br>
+                <span class="gradient-text">Clothes</span>
+            </h1>
+            <p class="hero-subtitle text-xl md:text-2xl text-gray-200 max-w-3xl mx-auto mb-10">
+                Discover our curated collection of premium clothing designed for those who dare to stand out. Quality meets style in every stitch.
+            </p>
+            <div class="hero-cta flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="looks.html" class="px-8 py-4 bg-gradient-to-r from-purple-600 to-blue-600 rounded-full font-semibold hover:opacity-90 transition-opacity">
+                    Shop Collection
+                </a>
+                <a href="about.html" class="px-8 py-4 border border-white rounded-full font-semibold hover:bg-white/20 transition-colors text-white">
+                    Our Story
+                </a>
+            </div>
+        </div>
+        <!-- Floating Images -->
+        <div class="absolute top-20 left-10 w-32 h-32 md:w-48 md:h-48 rounded-2xl overflow-hidden shadow-2xl hidden lg:block opacity-80">
+            <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=400&h=400&fit=crop" alt="Fashion" class="w-full h-full object-cover">
+        </div>
+        <div class="absolute top-40 right-20 w-40 h-40 md:w-56 md:h-56 rounded-2xl overflow-hidden shadow-2xl hidden lg:block opacity-80">
+            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=400&fit=crop" alt="Fashion" class="w-full h-full object-cover">
+        </div>
+        <div class="absolute bottom-32 left-20 w-36 h-36 md:w-52 md:h-52 rounded-2xl overflow-hidden shadow-2xl hidden lg:block opacity-80">
+            <img src="https://images.unsplash.com/photo-1591195853828-11db59a44f6b?w=400&h=400&fit=crop" alt="Fashion" class="w-full h-full object-cover">
+        </div>
+        <div class="absolute bottom-40 right-10 w-28 h-28 md:w-40 md:h-40 rounded-2xl overflow-hidden shadow-2xl hidden lg:block opacity-80">
+            <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=400&h=400&fit=crop" alt="Fashion" class="w-full h-full object-cover">
+        </div>
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce">
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Collections Section -->
+    <section id="services" class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="section-title text-4xl md:text-5xl font-bold mb-4">Our Collections</h2>
+                <p class="section-subtitle text-xl text-gray-600 max-w-2xl mx-auto">
+                    Explore our carefully crafted collections designed for every occasion, from casual streetwear to elegant formal wear.
+                </p>
+            </div>
+
+            <!-- Streetwear Collection -->
+            <div class="mb-20">
+                <h3 class="text-3xl font-bold mb-8 gradient-text">Streetwear Collection</h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="product-card card-gradient p-6 rounded-xl border border-gray-200 hover:border-purple-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-purple-900/30 to-blue-900/30 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=400&h=300&fit=crop" alt="Urban Hoodie" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2">Urban Hoodie</h4>
+                        <p class="text-gray-600 text-sm mb-3">Premium cotton blend with oversized fit and modern graphic print</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gradient-text">₹7,400</span>
+                            <button class="px-4 py-2 bg-purple-600 rounded-lg hover:bg-purple-700 transition-colors">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card card-gradient p-6 rounded-xl border border-gray-200 hover:border-purple-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-purple-900/30 to-blue-900/30 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=400&h=300&fit=crop" alt="Cargo Joggers" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2">Cargo Joggers</h4>
+                        <p class="text-gray-600 text-sm mb-3">Multi-pocket joggers with adjustable waistband and tapered fit</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gradient-text">₹6,225</span>
+                            <button class="px-4 py-2 bg-purple-600 rounded-lg hover:bg-purple-700 transition-colors">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card card-gradient p-6 rounded-xl border border-gray-200 hover:border-purple-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-purple-900/30 to-blue-900/30 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=300&fit=crop" alt="Graphic Tee" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2">Graphic Tee</h4>
+                        <p class="text-gray-600 text-sm mb-3">100% organic cotton with bold street art inspired design</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gradient-text">₹3,735</span>
+                            <button class="px-4 py-2 bg-purple-600 rounded-lg hover:bg-purple-700 transition-colors">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card card-gradient p-6 rounded-xl border border-gray-200 hover:border-purple-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-purple-900/30 to-blue-900/30 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=400&h=300&fit=crop" alt="Bomber Jacket" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2">Bomber Jacket</h4>
+                        <p class="text-gray-600 text-sm mb-3">Lightweight nylon bomber with ribbed cuffs and collar</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gradient-text">₹12,035</span>
+                            <button class="px-4 py-2 bg-purple-600 rounded-lg hover:bg-purple-700 transition-colors">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card card-gradient p-6 rounded-xl border border-gray-200 hover:border-purple-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-purple-900/30 to-blue-900/30 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=400&h=300&fit=crop" alt="Snapback Cap" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2">Snapback Cap</h4>
+                        <p class="text-gray-600 text-sm mb-3">Classic snapback with embroidered logo and adjustable strap</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gradient-text">₹2,905</span>
+                            <button class="px-4 py-2 bg-purple-600 rounded-lg hover:bg-purple-700 transition-colors">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card card-gradient p-6 rounded-xl border border-gray-200 hover:border-purple-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-purple-900/30 to-blue-900/30 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?w=400&h=300&fit=crop" alt="High-Top Sneakers" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2">High-Top Sneakers</h4>
+                        <p class="text-gray-600 text-sm mb-3">Leather high-tops with cushioned sole and bold color blocking</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gradient-text">₹10,375</span>
+                            <button class="px-4 py-2 bg-purple-600 rounded-lg hover:bg-purple-700 transition-colors">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card card-gradient p-6 rounded-xl border border-gray-200 hover:border-purple-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-purple-900/30 to-blue-900/30 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1576995853123-5a10305d93c0?w=400&h=300&fit=crop" alt="Denim Jacket" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2">Denim Jacket</h4>
+                        <p class="text-gray-600 text-sm mb-3">Vintage-wash denim with distressed details and multiple pockets</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gradient-text">₹9,130</span>
+                            <button class="px-4 py-2 bg-purple-600 rounded-lg hover:bg-purple-700 transition-colors">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card card-gradient p-6 rounded-xl border border-gray-200 hover:border-purple-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-purple-900/30 to-blue-900/30 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1506629082955-511b1aa562c8?w=400&h=300&fit=crop" alt="Track Pants" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2">Track Pants</h4>
+                        <p class="text-gray-600 text-sm mb-3">Athletic fit track pants with side stripes and elastic cuffs</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gradient-text">₹5,395</span>
+                            <button class="px-4 py-2 bg-purple-600 rounded-lg hover:bg-purple-700 transition-colors">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card card-gradient p-6 rounded-xl border border-gray-200 hover:border-purple-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-purple-900/30 to-blue-900/30 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=400&h=300&fit=crop" alt="Crossbody Bag" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2">Crossbody Bag</h4>
+                        <p class="text-gray-600 text-sm mb-3">Compact crossbody with multiple compartments and adjustable strap</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gradient-text">₹4,565</span>
+                            <button class="px-4 py-2 bg-purple-600 rounded-lg hover:bg-purple-700 transition-colors">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Formal Wear Collection -->
+            <div class="mb-20">
+                <h3 class="text-3xl font-bold mb-8 gradient-text">Formal Wear Collection</h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="product-card card-gradient p-6 rounded-xl border border-gray-200 hover:border-blue-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-blue-900/30 to-cyan-900/30 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=400&h=300&fit=crop" alt="Slim Fit Suit" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2">Slim Fit Suit</h4>
+                        <p class="text-gray-600 text-sm mb-3">Italian wool blend suit with modern slim cut and notch lapels</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gradient-text">₹41,085</span>
+                            <button class="px-4 py-2 bg-blue-600 rounded-lg hover:bg-blue-700 transition-colors">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card card-gradient p-6 rounded-xl border border-gray-200 hover:border-blue-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-blue-900/30 to-cyan-900/30 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=400&h=300&fit=crop" alt="Dress Shirt" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2">Dress Shirt</h4>
+                        <p class="text-gray-600 text-sm mb-3">Premium cotton poplin shirt with spread collar and French cuffs</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gradient-text">₹7,885</span>
+                            <button class="px-4 py-2 bg-blue-600 rounded-lg hover:bg-blue-700 transition-colors">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card card-gradient p-6 rounded-xl border border-gray-200 hover:border-blue-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-blue-900/30 to-cyan-900/30 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1566174053879-31528523f8ae?w=400&h=300&fit=crop" alt="Evening Gown" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2">Evening Gown</h4>
+                        <p class="text-gray-600 text-sm mb-3">Elegant silk gown with flowing silhouette and subtle beading</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gradient-text">₹31,955</span>
+                            <button class="px-4 py-2 bg-blue-600 rounded-lg hover:bg-blue-700 transition-colors">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card card-gradient p-6 rounded-xl border border-gray-200 hover:border-blue-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-blue-900/30 to-cyan-900/30 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=300&fit=crop" alt="Blazer" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2">Blazer</h4>
+                        <p class="text-gray-600 text-sm mb-3">Tailored blazer in stretch fabric for comfort and style</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gradient-text">₹18,675</span>
+                            <button class="px-4 py-2 bg-blue-600 rounded-lg hover:bg-blue-700 transition-colors">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card card-gradient p-6 rounded-xl border border-gray-200 hover:border-blue-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-blue-900/30 to-cyan-900/30 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=400&h=300&fit=crop" alt="Dress Pants" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2">Dress Pants</h4>
+                        <p class="text-gray-600 text-sm mb-3">Flat-front dress pants with tailored fit and wrinkle resistance</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gradient-text">₹10,375</span>
+                            <button class="px-4 py-2 bg-blue-600 rounded-lg hover:bg-blue-700 transition-colors">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card card-gradient p-6 rounded-xl border border-gray-200 hover:border-blue-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-blue-900/30 to-cyan-900/30 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=400&h=300&fit=crop" alt="Cocktail Dress" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2">Cocktail Dress</h4>
+                        <p class="text-gray-600 text-sm mb-3">Sleeveless cocktail dress with A-line skirt and subtle shimmer</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gradient-text">₹16,185</span>
+                            <button class="px-4 py-2 bg-blue-600 rounded-lg hover:bg-blue-700 transition-colors">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card card-gradient p-6 rounded-xl border border-gray-200 hover:border-blue-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-blue-900/30 to-cyan-900/30 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1614252235316-8c857d38b5f4?w=400&h=300&fit=crop" alt="Oxford Shoes" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2">Oxford Shoes</h4>
+                        <p class="text-gray-600 text-sm mb-3">Classic leather oxfords with brogue detailing and leather sole</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gradient-text">₹15,355</span>
+                            <button class="px-4 py-2 bg-blue-600 rounded-lg hover:bg-blue-700 transition-colors">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card card-gradient p-6 rounded-xl border border-gray-200 hover:border-blue-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-blue-900/30 to-cyan-900/30 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1589756823695-278bc923f962?w=400&h=300&fit=crop" alt="Silk Tie" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2">Silk Tie</h4>
+                        <p class="text-gray-600 text-sm mb-3">Handmade silk tie with classic patterns and premium finish</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gradient-text">₹5,395</span>
+                            <button class="px-4 py-2 bg-blue-600 rounded-lg hover:bg-blue-700 transition-colors">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card card-gradient p-6 rounded-xl border border-gray-200 hover:border-blue-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-blue-900/30 to-cyan-900/30 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&h=300&fit=crop" alt="Leather Belt" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2">Leather Belt</h4>
+                        <p class="text-gray-600 text-sm mb-3">Genuine leather belt with brushed metal buckle</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gradient-text">₹4,565</span>
+                            <button class="px-4 py-2 bg-blue-600 rounded-lg hover:bg-blue-700 transition-colors">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Casual Collection -->
+            <div class="mb-20">
+                <h3 class="text-3xl font-bold mb-8 gradient-text">Casual Collection</h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="product-card card-gradient p-6 rounded-xl border border-gray-200 hover:border-pink-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-pink-900/30 to-rose-900/30 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=300&fit=crop" alt="Classic Tee" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2">Classic Tee</h4>
+                        <p class="text-gray-600 text-sm mb-3">Soft cotton t-shirt with relaxed fit and essential colors</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gradient-text">₹2,905</span>
+                            <button class="px-4 py-2 bg-pink-600 rounded-lg hover:bg-pink-700 transition-colors">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card card-gradient p-6 rounded-xl border border-gray-200 hover:border-pink-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-pink-900/30 to-rose-900/30 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1591195853828-11db59a44f6b?w=400&h=300&fit=crop" alt="Chino Shorts" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2">Chino Shorts</h4>
+                        <p class="text-gray-600 text-sm mb-3">Comfortable chino shorts with stretch fabric and classic styling</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gradient-text">₹4,565</span>
+                            <button class="px-4 py-2 bg-pink-600 rounded-lg hover:bg-pink-700 transition-colors">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card card-gradient p-6 rounded-xl border border-gray-200 hover:border-pink-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-pink-900/30 to-rose-900/30 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=400&h=300&fit=crop" alt="Linen Shirt" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2">Linen Shirt</h4>
+                        <p class="text-gray-600 text-sm mb-3">Breathable linen shirt perfect for warm weather casual looks</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gradient-text">₹6,225</span>
+                            <button class="px-4 py-2 bg-pink-600 rounded-lg hover:bg-pink-700 transition-colors">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card card-gradient p-6 rounded-xl border border-gray-200 hover:border-pink-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-pink-900/30 to-rose-900/30 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1576871337622-98d48d1cf531?w=400&h=300&fit=crop" alt="Sweatshirt" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2">Sweatshirt</h4>
+                        <p class="text-gray-600 text-sm mb-3">Cozy fleece sweatshirt with ribbed cuffs and crew neck</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gradient-text">₹5,395</span>
+                            <button class="px-4 py-2 bg-pink-600 rounded-lg hover:bg-pink-700 transition-colors">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card card-gradient p-6 rounded-xl border border-gray-200 hover:border-pink-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-pink-900/30 to-rose-900/30 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=400&h=300&fit=crop" alt="Jeans" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2">Jeans</h4>
+                        <p class="text-gray-600 text-sm mb-3">Classic straight-leg jeans with medium wash and comfortable stretch</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gradient-text">₹7,055</span>
+                            <button class="px-4 py-2 bg-pink-600 rounded-lg hover:bg-pink-700 transition-colors">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card card-gradient p-6 rounded-xl border border-gray-200 hover:border-pink-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-pink-900/30 to-rose-900/30 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=400&h=300&fit=crop" alt="Cardigan" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2">Cardigan</h4>
+                        <p class="text-gray-600 text-sm mb-3">Soft knit cardigan with button front and versatile styling</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gradient-text">₹7,885</span>
+                            <button class="px-4 py-2 bg-pink-600 rounded-lg hover:bg-pink-700 transition-colors">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card card-gradient p-6 rounded-xl border border-gray-200 hover:border-pink-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-pink-900/30 to-rose-900/30 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1625910513413-5fc45b64e95a?w=400&h=300&fit=crop" alt="Polo Shirt" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2">Polo Shirt</h4>
+                        <p class="text-gray-600 text-sm mb-3">Classic pique cotton polo with ribbed collar and cuffs</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gradient-text">₹4,565</span>
+                            <button class="px-4 py-2 bg-pink-600 rounded-lg hover:bg-pink-700 transition-colors">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card card-gradient p-6 rounded-xl border border-gray-200 hover:border-pink-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-pink-900/30 to-rose-900/30 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=400&h=300&fit=crop" alt="Sundress" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2">Sundress</h4>
+                        <p class="text-gray-600 text-sm mb-3">Flowy sundress with floral print and adjustable straps</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gradient-text">₹7,055</span>
+                            <button class="px-4 py-2 bg-pink-600 rounded-lg hover:bg-pink-700 transition-colors">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card card-gradient p-6 rounded-xl border border-gray-200 hover:border-pink-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-pink-900/30 to-rose-900/30 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?w=400&h=300&fit=crop" alt="Canvas Sneakers" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2">Canvas Sneakers</h4>
+                        <p class="text-gray-600 text-sm mb-3">Classic canvas sneakers with rubber sole and timeless design</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gradient-text">₹5,395</span>
+                            <button class="px-4 py-2 bg-pink-600 rounded-lg hover:bg-pink-700 transition-colors">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sustainable Line -->
+            <div class="mb-20">
+                <h3 class="text-3xl font-bold mb-8 gradient-text">Sustainable Line</h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="product-card card-gradient p-6 rounded-xl border border-gray-200 hover:border-orange-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-orange-900/30 to-amber-900/30 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=300&fit=crop" alt="Organic Cotton Tee" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2">Organic Cotton Tee</h4>
+                        <p class="text-gray-600 text-sm mb-3">100% GOTS certified organic cotton with natural dyes</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gradient-text">₹3,735</span>
+                            <button class="px-4 py-2 bg-orange-600 rounded-lg hover:bg-orange-700 transition-colors">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card card-gradient p-6 rounded-xl border border-gray-200 hover:border-orange-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-orange-900/30 to-amber-900/30 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1576995853123-5a10305d93c0?w=400&h=300&fit=crop" alt="Recycled Denim Jacket" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2">Recycled Denim Jacket</h4>
+                        <p class="text-gray-600 text-sm mb-3">Made from 80% recycled denim fibers with eco-friendly finish</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gradient-text">₹11,205</span>
+                            <button class="px-4 py-2 bg-orange-600 rounded-lg hover:bg-orange-700 transition-colors">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card card-gradient p-6 rounded-xl border border-gray-200 hover:border-orange-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-orange-900/30 to-amber-900/30 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=400&h=300&fit=crop" alt="Bamboo Hoodie" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2">Bamboo Hoodie</h4>
+                        <p class="text-gray-600 text-sm mb-3">Sustainable bamboo fabric with natural antibacterial properties</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gradient-text">₹7,885</span>
+                            <button class="px-4 py-2 bg-orange-600 rounded-lg hover:bg-orange-700 transition-colors">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card card-gradient p-6 rounded-xl border border-gray-200 hover:border-orange-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-orange-900/30 to-amber-900/30 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=400&h=300&fit=crop" alt="Hemp Pants" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2">Hemp Pants</h4>
+                        <p class="text-gray-600 text-sm mb-3">Durable hemp blend pants with relaxed fit and natural comfort</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gradient-text">₹7,055</span>
+                            <button class="px-4 py-2 bg-orange-600 rounded-lg hover:bg-orange-700 transition-colors">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card card-gradient p-6 rounded-xl border border-gray-200 hover:border-orange-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-orange-900/30 to-amber-900/30 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=400&h=300&fit=crop" alt="Tencel Dress" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2">Tencel Dress</h4>
+                        <p class="text-gray-600 text-sm mb-3">Flowing Tencel dress made from sustainably sourced wood pulp</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gradient-text">₹10,375</span>
+                            <button class="px-4 py-2 bg-orange-600 rounded-lg hover:bg-orange-700 transition-colors">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card card-gradient p-6 rounded-xl border border-gray-200 hover:border-orange-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-orange-900/30 to-amber-900/30 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=400&h=300&fit=crop" alt="Recycled Polyester Jacket" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2">Recycled Polyester Jacket</h4>
+                        <p class="text-gray-600 text-sm mb-3">Lightweight jacket made from 100% recycled plastic bottles</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gradient-text">₹9,545</span>
+                            <button class="px-4 py-2 bg-orange-600 rounded-lg hover:bg-orange-700 transition-colors">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card card-gradient p-6 rounded-xl border border-gray-200 hover:border-orange-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-orange-900/30 to-amber-900/30 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1591195853828-11db59a44f6b?w=400&h=300&fit=crop" alt="Organic Linen Shorts" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2">Organic Linen Shorts</h4>
+                        <p class="text-gray-600 text-sm mb-3">Breathable organic linen shorts perfect for eco-conscious summer</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gradient-text">₹5,395</span>
+                            <button class="px-4 py-2 bg-orange-600 rounded-lg hover:bg-orange-700 transition-colors">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card card-gradient p-6 rounded-xl border border-gray-200 hover:border-orange-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-orange-900/30 to-amber-900/30 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=400&h=300&fit=crop" alt="Cork Wallet" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2">Cork Wallet</h4>
+                        <p class="text-gray-600 text-sm mb-3">Vegan leather wallet made from sustainable cork material</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gradient-text">₹3,735</span>
+                            <button class="px-4 py-2 bg-orange-600 rounded-lg hover:bg-orange-700 transition-colors">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Accessories -->
+            <div class="mb-20">
+                <h3 class="text-3xl font-bold mb-8 gradient-text">Accessories</h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="product-card card-gradient p-6 rounded-xl border border-gray-200 hover:border-green-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-green-900/30 to-emerald-900/30 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=400&h=300&fit=crop" alt="Leather Tote Bag" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2">Leather Tote Bag</h4>
+                        <p class="text-gray-600 text-sm mb-3">Spacious leather tote with multiple compartments and reinforced handles</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gradient-text">₹15,355</span>
+                            <button class="px-4 py-2 bg-green-600 rounded-lg hover:bg-green-700 transition-colors">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card card-gradient p-6 rounded-xl border border-gray-200 hover:border-green-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-green-900/30 to-emerald-900/30 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1599643478518-17488fbbcd75?w=400&h=300&fit=crop" alt="Statement Necklace" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2">Statement Necklace</h4>
+                        <p class="text-gray-600 text-sm mb-3">Bold geometric necklace with gold-plated finish</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gradient-text">₹6,225</span>
+                            <button class="px-4 py-2 bg-green-600 rounded-lg hover:bg-green-700 transition-colors">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card card-gradient p-6 rounded-xl border border-gray-200 hover:border-green-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-green-900/30 to-emerald-900/30 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1576871337622-98d48d1cf531?w=400&h=300&fit=crop" alt="Wool Beanie" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2">Wool Beanie</h4>
+                        <p class="text-gray-600 text-sm mb-3">Soft merino wool beanie with classic ribbed design</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gradient-text">₹2,905</span>
+                            <button class="px-4 py-2 bg-green-600 rounded-lg hover:bg-green-700 transition-colors">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card card-gradient p-6 rounded-xl border border-gray-200 hover:border-green-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-green-900/30 to-emerald-900/30 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&h=300&fit=crop" alt="Leather Belt" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2">Leather Belt</h4>
+                        <p class="text-gray-600 text-sm mb-3">Premium leather belt with brushed metal buckle</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gradient-text">₹4,565</span>
+                            <button class="px-4 py-2 bg-green-600 rounded-lg hover:bg-green-700 transition-colors">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card card-gradient p-6 rounded-xl border border-gray-200 hover:border-green-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-green-900/30 to-emerald-900/30 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=400&h=300&fit=crop" alt="Sunglasses" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2">Sunglasses</h4>
+                        <p class="text-gray-600 text-sm mb-3">UV400 protection sunglasses with polarized lenses</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gradient-text">₹7,885</span>
+                            <button class="px-4 py-2 bg-green-600 rounded-lg hover:bg-green-700 transition-colors">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card card-gradient p-6 rounded-xl border border-gray-200 hover:border-green-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-green-900/30 to-emerald-900/30 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=400&h=300&fit=crop" alt="Watch" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2">Watch</h4>
+                        <p class="text-gray-600 text-sm mb-3">Minimalist analog watch with leather strap and Japanese movement</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gradient-text">₹13,695</span>
+                            <button class="px-4 py-2 bg-green-600 rounded-lg hover:bg-green-700 transition-colors">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card card-gradient p-6 rounded-xl border border-gray-200 hover:border-green-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-green-900/30 to-emerald-900/30 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1520903920243-00d872a2d1c9?w=400&h=300&fit=crop" alt="Scarves" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2">Scarves</h4>
+                        <p class="text-gray-600 text-sm mb-3">Soft cashmere blend scarf in versatile solid colors</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gradient-text">₹5,395</span>
+                            <button class="px-4 py-2 bg-green-600 rounded-lg hover:bg-green-700 transition-colors">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card card-gradient p-6 rounded-xl border border-gray-200 hover:border-green-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-green-900/30 to-emerald-900/30 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&h=300&fit=crop" alt="Backpack" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2">Backpack</h4>
+                        <p class="text-gray-600 text-sm mb-3">Durable canvas backpack with laptop sleeve and multiple pockets</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gradient-text">₹7,055</span>
+                            <button class="px-4 py-2 bg-green-600 rounded-lg hover:bg-green-700 transition-colors">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Custom Tailoring -->
+            <div class="mb-20">
+                <h3 class="text-3xl font-bold mb-8 gradient-text">Custom Tailoring</h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="product-card card-gradient p-6 rounded-xl border border-gray-200 hover:border-violet-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-violet-900/30 to-purple-900/30 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=400&h=300&fit=crop" alt="Bespoke Suit" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2">Bespoke Suit</h4>
+                        <p class="text-gray-600 text-sm mb-3">Fully custom tailored suit with multiple fittings and premium fabrics</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gradient-text">₹74,285</span>
+                            <button class="px-4 py-2 bg-violet-600 rounded-lg hover:bg-violet-700 transition-colors">Book Now</button>
+                        </div>
+                    </div>
+                    <div class="product-card card-gradient p-6 rounded-xl border border-gray-200 hover:border-violet-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-violet-900/30 to-purple-900/30 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=400&h=300&fit=crop" alt="Made-to-Measure Shirt" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2">Made-to-Measure Shirt</h4>
+                        <p class="text-gray-600 text-sm mb-3">Custom fitted shirt with your choice of fabric and collar style</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gradient-text">₹12,035</span>
+                            <button class="px-4 py-2 bg-violet-600 rounded-lg hover:bg-violet-700 transition-colors">Book Now</button>
+                        </div>
+                    </div>
+                    <div class="product-card card-gradient p-6 rounded-xl border border-gray-200 hover:border-violet-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-violet-900/30 to-purple-900/30 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1566174053879-31528523f8ae?w=400&h=300&fit=crop" alt="Custom Dress" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2">Custom Dress</h4>
+                        <p class="text-gray-600 text-sm mb-3">Bespoke dress designed and fitted to your exact measurements</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gradient-text">₹41,085</span>
+                            <button class="px-4 py-2 bg-violet-600 rounded-lg hover:bg-violet-700 transition-colors">Book Now</button>
+                        </div>
+                    </div>
+                    <div class="product-card card-gradient p-6 rounded-xl border border-gray-200 hover:border-violet-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-violet-900/30 to-purple-900/30 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=300&fit=crop" alt="Tailored Blazer" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2">Tailored Blazer</h4>
+                        <p class="text-gray-600 text-sm mb-3">Custom blazer with personalized fit and styling options</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gradient-text">₹28,635</span>
+                            <button class="px-4 py-2 bg-violet-600 rounded-lg hover:bg-violet-700 transition-colors">Book Now</button>
+                        </div>
+                    </div>
+                    <div class="product-card card-gradient p-6 rounded-xl border border-gray-200 hover:border-violet-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-violet-900/30 to-purple-900/30 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=400&h=300&fit=crop" alt="Custom Trousers" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2">Custom Trousers</h4>
+                        <p class="text-gray-600 text-sm mb-3">Perfectly fitted trousers with your choice of fabric and style</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gradient-text">₹16,185</span>
+                            <button class="px-4 py-2 bg-violet-600 rounded-lg hover:bg-violet-700 transition-colors">Book Now</button>
+                        </div>
+                    </div>
+                    <div class="product-card card-gradient p-6 rounded-xl border border-gray-200 hover:border-violet-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-violet-900/30 to-purple-900/30 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=400&h=300&fit=crop" alt="Bridal Gown" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2">Bridal Gown</h4>
+                        <p class="text-gray-600 text-sm mb-3">Exquisite custom bridal gown with detailed craftsmanship</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gradient-text">₹1,24,085</span>
+                            <button class="px-4 py-2 bg-violet-600 rounded-lg hover:bg-violet-700 transition-colors">Book Now</button>
+                        </div>
+                    </div>
+                    <div class="product-card card-gradient p-6 rounded-xl border border-gray-200 hover:border-violet-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-violet-900/30 to-purple-900/30 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=400&h=300&fit=crop" alt="Custom Coat" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2">Custom Coat</h4>
+                        <p class="text-gray-600 text-sm mb-3">Bespoke overcoat tailored for perfect fit and timeless style</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gradient-text">₹49,385</span>
+                            <button class="px-4 py-2 bg-violet-600 rounded-lg hover:bg-violet-700 transition-colors">Book Now</button>
+                        </div>
+                    </div>
+                    <div class="product-card card-gradient p-6 rounded-xl border border-gray-200 hover:border-violet-500/50 transition-all">
+                        <div class="h-48 bg-gradient-to-br from-violet-900/30 to-purple-900/30 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=400&h=300&fit=crop" alt="Alterations Service" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="text-xl font-semibold mb-2">Alterations Service</h4>
+                        <p class="text-gray-600 text-sm mb-3">Professional alterations to ensure perfect fit for any garment</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gradient-text">₹3,735</span>
+                            <button class="px-4 py-2 bg-violet-600 rounded-lg hover:bg-violet-700 transition-colors">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 bg-gray-50 border-t border-gray-200">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+                <div class="text-2xl font-bold gradient-text">Fenix</div>
+                <div class="flex gap-6">
+                    <a href="#" class="text-gray-600 hover:text-gray-900 transition-colors">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/></svg>
+                    </a>
+                    <a href="#" class="text-gray-600 hover:text-gray-900 transition-colors">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                    </a>
+                    <a href="#" class="text-gray-600 hover:text-gray-900 transition-colors">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                    </a>
+                    <a href="#" class="text-gray-600 hover:text-gray-900 transition-colors">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                    </a>
+                </div>
+                <p class="text-gray-600 text-sm">© 2024 Fenix. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="fenix.js"></script>
+</body>
+</html>
